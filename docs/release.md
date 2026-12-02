@@ -19,6 +19,33 @@ Additional fixes are identified in the Fix List section below.
 Please refer to [Installing Teamstudio Export](installing.md) for details on system requirements and installation. This page will be updated with any known issues and fixes as they become available.
 
 ## Fix List
+### Export 5.1.1
+[555] Protect @Repeat from array dimensions errors  
+[556] PDF newpage paragraph attribute doesn't respect hidewhen  
+[557] Repair missing copied paragraph hide formulas  
+[559] Handle inverted coordinates in PDF imagemaps  
+[560] Change informational version format to be semver compliant  
+[561] Remove 'Missing subform' message from HTML/PDF export  
+[562] PDF may not correctly render right and bottom borders for merged cells  
+[563] HTML does not render styled table tabs correctly  
+[564] Export can rarely omit unstyled paragraph text  
+[565] HTML error for image resource references with a caption  
+[566] PDF can use incorrect background color  
+[567] Render unid item values as doclinks  
+[568] Fix 'cannot access file' exception processing certain corrupt OLE objects  
+[569] Rare stack overflow crash generating a PDF  
+[570] Data export field picker may miss subform fields  
+[571] Fix SR.LocalFileHeaderCorrupt error exporting to HTML/PDF  
+[572] Fix 'No relation set up' error for shared fields with UNID values  
+[573] Prevent runaway subform recursion  
+[574] Attachments export unnecessarily deduplicates some file names  
+[575] Archiving creates some temp files in system temp directory  
+[576] Archiving should log view archive failures  
+[577] Handle missing unreferenced attachments  
+[578] Support superscript text  
+[579] Improve PDF table width scaling  
+[581] Upgrade .NET 10 version
+
 ### Export 5.1.0
 [545] Fix debug warnings from SQLite  
 [546] Constant columns are not properly handled in @DbLookup  
